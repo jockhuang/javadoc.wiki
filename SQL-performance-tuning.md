@@ -1,5 +1,5 @@
-* SELECT fields instead of using SELECT *
-* Avoid SELECT DISTINCT
-* Create joins with INNER JOIN (not WHERE)
-* Use WHERE instead of HAVING to define filters
-* Index
+1. SELECT fields instead of using SELECT *
+1. Avoid SELECT DISTINCT
+1. Create joins with INNER JOIN (not WHERE)
+1. Use WHERE instead of HAVING to define filters
+1. Index
