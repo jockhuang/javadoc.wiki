@@ -14,4 +14,10 @@ B-tree index can be used for column comparisons in expressions that use the =, >
 They are used only for equality comparisons that use the =, in or <=> operators (but are very fast). They are not used for comparison operators such as < that find a range of values.
 
 # Query Analyzer
+using query analyzer to improve the SQL performance, focus on these two columns Type & Extra
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-01-25%20at%205.40.26%E2%80%AFPM.png?raw=true)
+
+* The performance of type
+system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_subquery > index_subquery > range > index > ALL
+
+If the Type is Index or ALL and the records of the table are huge, we need to improve the SQL or create an index.
