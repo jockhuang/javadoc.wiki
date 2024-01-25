@@ -12,3 +12,6 @@ B-tree index can be used for column comparisons in expressions that use the =, >
 ## Hash
 
 They are used only for equality comparisons that use the =, in or <=> operators (but are very fast). They are not used for comparison operators such as < that find a range of values.
+
+# Query Analyzer
+![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-01-25%20at%205.40.26%E2%80%AFPM.png?raw=true)
