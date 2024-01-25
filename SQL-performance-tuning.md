@@ -4,11 +4,11 @@
 1. Use WHERE instead of HAVING to define filters
 1. Index
 
-> Index type
-> > B-tree
+## Index type
+### B-tree
 
 B-tree index can be used for column comparisons in expressions that use the =, >, >=, <, <=, or BETWEEN operators. 
 
-> > Hash
+### Hash
 
 They are used only for equality comparisons that use the =, in or <=> operators (but are very fast). They are not used for comparison operators such as < that find a range of values.
