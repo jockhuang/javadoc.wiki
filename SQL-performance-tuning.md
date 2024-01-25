@@ -24,3 +24,11 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 > If the Type is Index or ALL and the records of the table are huge, we need to improve the SQL or create an index.
 
 * if the Extra column shows Using filesort or Using temporary that also means we need optimization.
+
+# The index is invalid in these situations.
+* !=, <>, NOT IN, NOT EXISTS, NOT LIKE
+* Type conversion
+* LIKE “%abc%” (LIKE “abc% will use index)
+* Any calculations on index column
+* OR 
+
