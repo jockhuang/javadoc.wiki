@@ -11,7 +11,9 @@ B-tree index can be used for column comparisons in expressions that use the =, >
 
 ## Hash
 
-They are used only for equality comparisons that use the =, in or <=> operators (but are very fast). They are not used for comparison operators such as < that find a range of values.
+They are used only for equality comparisons that use the =, in, or <=> operators (but are very fast). They are not used for comparison operators such as < that find a range of values.
+
+> Correct index type will improve the performance of what kind of query we are using.
 
 # Query Analyzer
 using query analyzer to improve the SQL performance, focus on these two columns Type & Extra
@@ -33,7 +35,7 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 * OR 
 
 # Exceptions
-> Sometimes mysql will give up to using index if it think full table scan is faster.
+> Sometimes MySQL will give up using index if it thinks full table scan is faster.
 * The table is so small that it is faster to perform a table scan than to bother with a key lookup. This is common for tables with fewer than 10 rows and a short row length.
 
 * There are no usable restrictions in the ON or WHERE clause for indexed columns.
