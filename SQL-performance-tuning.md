@@ -20,4 +20,6 @@ using query analyzer to improve the SQL performance, focus on these two columns 
 * The performance of type
 system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_subquery > index_subquery > range > index > ALL
 
-If the Type is Index or ALL and the records of the table are huge, we need to improve the SQL or create an index.
+> If the Type is Index or ALL and the records of the table are huge, we need to improve the SQL or create an index.
+
+* if the Extra column shows Using filesort or Using temporary that also means we need optimization.
