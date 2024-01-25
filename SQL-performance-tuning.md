@@ -15,6 +15,7 @@ They are used only for equality comparisons that use the =, in or <=> operators 
 
 # Query Analyzer
 using query analyzer to improve the SQL performance, focus on these two columns Type & Extra
+
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-01-25%20at%205.40.26%E2%80%AFPM.png?raw=true)
 
 * The performance of type
