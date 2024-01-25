@@ -3,3 +3,7 @@
 1. Create joins with INNER JOIN (not WHERE)
 1. Use WHERE instead of HAVING to define filters
 1. Index
+
+> Index type
+> > B-tree
+> > Hash
