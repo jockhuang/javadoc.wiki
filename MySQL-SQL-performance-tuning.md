@@ -1,3 +1,6 @@
+First of all, I want to say that adding more powerful CPUs or memory is not in the scope of discussion.
+we just focus on solving the problem with the same resources.
+
 1. SELECT fields instead of using SELECT *
 1. Avoid SELECT DISTINCT
 1. Create joins with INNER JOIN (not WHERE)
