@@ -1,4 +1,4 @@
-First of all, I want to say that adding more powerful CPUs or memory is not in the scope of discussion.
+First of all, adding more powerful CPUs or memory is not in the scope of discussion.
 we just focus on solving the problem with the same resources.
 
 1. SELECT fields instead of using SELECT *
