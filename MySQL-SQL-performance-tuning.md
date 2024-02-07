@@ -36,11 +36,13 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 * LIKE “%abc%” (LIKE “abc% will use index)
 * Any calculations on index column
 * OR 
+
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.15%E2%80%AFPM.png?raw=true)
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.22%E2%80%AFPM.png?raw=true)
 
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.25%E2%80%AFPM.png?raw=true)
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.35%E2%80%AFPM.png?raw=true)
+
 # Exceptions
 > Sometimes MySQL will give up using index if it thinks full table scan is faster.
 * The table is so small that it is faster to perform a table scan than to bother with a key lookup. This is common for tables with fewer than 10 rows and a short row length.
