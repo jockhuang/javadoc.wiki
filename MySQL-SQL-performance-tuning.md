@@ -37,9 +37,12 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 * Any calculations on index column
 * OR 
 
+the following two queries get the same result, but the first one took much longer.
+
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.15%E2%80%AFPM.png?raw=true)
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.22%E2%80%AFPM.png?raw=true)
 
+the next two queries show when the index is been used.
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.25%E2%80%AFPM.png?raw=true)
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.35%E2%80%AFPM.png?raw=true)
 
