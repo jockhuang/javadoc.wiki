@@ -30,7 +30,7 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 
 * if the Extra column shows Using filesort or Using temporary that also means we need optimization.
 
-# The index is invalid in these situations.
+# These situations will cause index failure
 * !=, <>, NOT IN, NOT EXISTS, NOT LIKE
 * Type conversion
 * LIKE “%abc%” (LIKE “abc% will use index)
