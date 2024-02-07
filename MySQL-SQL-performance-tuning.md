@@ -40,10 +40,12 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 **The following two queries yield the same result; however, the first query took significantly longer to execute.**
 
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.15%E2%80%AFPM.png?raw=true)
+
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.20.22%E2%80%AFPM.png?raw=true)
 
 **The next two queries serve the same purpose; however, only the second one utilizes an index.**
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.25%E2%80%AFPM.png?raw=true)
+
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.35%E2%80%AFPM.png?raw=true)
 
 # Exceptions
