@@ -1,1 +1,0 @@
-Copyright © 2024 Jock. All Rights Reserved.
