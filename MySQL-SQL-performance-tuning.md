@@ -48,6 +48,18 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 
 ![](https://github.com/jockhuang/javadoc/blob/main/img/Screenshot%202024-02-07%20at%206.21.35%E2%80%AFPM.png?raw=true)
 
+#composite index
+index(a,b,c)
+|	|Using index|
+|where a=3	|Yes, only using a|
+||where a=3 and b=5	|Yes, using a,b|
+|where a=3 and b=5 and c=4	|Yes, using a,b,c|
+|where a=3 and b=5 order by c	|Yes, using a,b,c|
+|where b=3 or where c=4	|No|
+|where a=3 and c=4	|Yes, only using a|
+|where a=3 and b>10 |and c=7	Yes, using a,b|
+|where a=3 and b like 'xx%' and c=7	|Yes, using a,b|
+
 # Exceptions
 > Sometimes MySQL will give up using index if it thinks full table scan is faster.
 * The table is so small that it is faster to perform a table scan than to bother with a key lookup. This is common for tables with fewer than 10 rows and a short row length.
@@ -57,3 +69,12 @@ system > const > eq_ref > ref > fulltext > ref_or_null > index_merge > unique_su
 * You are comparing indexed columns with constant values and MySQL has calculated (based on the index tree) that the constants cover too large a part of the table and that a table scan would be faster. 
 
 * You are using a key with low cardinality (many rows match the key value) through another column. In this case, MySQL assumes that by using the key it is likely to perform many key lookups and that a table scan would be faster.
+
+
+#Others
+
+* using ISNULL() to check whether an expression is NULL or not
+
+* Add a unique index if the business logic does not allow duplicate values 
+
+* update method only update those fields that want to be changed
