@@ -77,6 +77,12 @@ index(a,b,c)
 
 * using ISNULL() to check whether an expression is NULL or not
 
+`null <> null is null, not false`
+
+`null=null is null, not true,`
+
+`Null<>1 is null`
+
 * Add a unique index if the business logic does not allow duplicate values 
 
 * update method only update those fields that want to be changed
